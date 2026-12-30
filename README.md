@@ -12,4 +12,4 @@
 </p>
  ⠀⠀⠀ ⠀
  <h5 align=center>  
-<img src="https://file.garden/aOFJZUM02SFxAPgt/1d088c78-5872-4324-8063-f699f87633ac.png" alt="" width="500">
+<img src="https://file.garden/aOFJZUM02SFxAPgt/e506e273-ff5c-428d-8e2a-e8c5e0a24047.png" alt="" width="500">
