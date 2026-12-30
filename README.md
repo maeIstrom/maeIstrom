@@ -14,4 +14,4 @@
 </p>
  ⠀⠀⠀ ⠀
  <h5 align=center>  
-<img src="https://file.garden/aOFJZUM02SFxAPgt/e506e273-ff5c-428d-8e2a-e8c5e0a24047.png" alt="" width="400">
+<img src="https://file.garden/aOFJZUM02SFxAPgt/cartwing.png" alt="" width="450">
